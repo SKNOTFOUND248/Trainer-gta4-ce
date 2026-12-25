@@ -1,0 +1,17 @@
+# Build & IDE artifacts
+build/
+ready_to_install/
+*.obj
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.asi
+*.dll
+
+# Third-party downloaded archives (see README for official links)
+deps/
+
+# Runtime logs & user favorites
+*.log
+ShreeTrainer_Favorites.ini
